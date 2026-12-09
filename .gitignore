@@ -1,0 +1,27 @@
+# .NET 编译输出
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+
+# 项目缓存
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 构建日志
+*.log
+*.cache
+
+# 资源、反编译产生的 bin（你刚才大量出现的这类）
+*.bin
+
+# 其他
+Thumbs.db
+.DS_Store
+
+# NuGet 包（一般不需要提交）
+packages/
+*.nupkg
